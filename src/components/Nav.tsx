@@ -112,6 +112,7 @@ export default function Nav() {
             <div className="flex items-end justify-between text-sm text-muted">
               <div className="space-y-1">
                 <a href={`mailto:${profile.email}`} className="block text-text">{profile.email}</a>
+                <a href={profile.phoneHref} className="block">{profile.phone}</a>
                 <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="block">LinkedIn ↗</a>
               </div>
               <a href={profile.resume} download className="rounded-full border border-line-strong px-4 py-2 text-text">Resume ↓</a>

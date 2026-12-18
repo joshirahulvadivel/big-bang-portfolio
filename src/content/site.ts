@@ -6,7 +6,9 @@ export const profile = {
   role: "Project, Program & Operations Professional",
   location: "Erode, India",
   email: "joshirahulvadivel@gmail.com",
-  linkedin: "https://in.linkedin.com/in/joshirahulvadivel",
+  phone: "+91 63829 54476",
+  phoneHref: "tel:+916382954476",
+  linkedin: "https://www.linkedin.com/in/joshirahulvadivel/",
   resume: "/joshirahul-vadivel-resume.pdf",
   portrait: "/joshirahul-vadivel-portrait.webp",
   avatar: "/joshirahul-vadivel-avatar.webp",
@@ -16,7 +18,7 @@ export const profile = {
   tagline:
     "I keep projects, teams and international clients moving: on time, on SLA, and on the same page.",
   summary:
-    "Project, program and operations professional with 4+ years at araCreate Group, progressing from Moderator through Senior Moderator and Operations Team Lead to Associate Project Manager. I coordinate stakeholders, clients and vendors across risks, escalations, SLA/KPI commitments and reporting for international clients.",
+    "Project, program and operations professional with 4+ years at araCreate Group, progressing from Moderator through Senior Moderator and Operations Team Lead to Associate Project Manager. I coordinate stakeholders, clients and vendors across risks, escalations, SLA/KPI commitments and reporting for international clients. Experience includes 24/7 service delivery, events and workshops for 200+ students, and QA exposure.",
 };
 
 export const stats = [

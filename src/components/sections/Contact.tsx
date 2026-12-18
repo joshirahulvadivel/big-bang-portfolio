@@ -60,6 +60,11 @@ export default function Contact() {
             </a>
           </Magnetic>
           <Magnetic>
+            <a href={profile.phoneHref} className="block rounded-full border border-line-strong px-7 py-5 text-sm hover:border-text">
+              {profile.phone}
+            </a>
+          </Magnetic>
+          <Magnetic>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="block rounded-full border border-line-strong px-7 py-5 text-sm hover:border-text">
               LinkedIn ↗
             </a>

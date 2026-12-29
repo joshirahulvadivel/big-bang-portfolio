@@ -30,10 +30,14 @@ export default function Hero() {
 
           <h1 className="font-serif text-[clamp(3.6rem,11vw,10rem)] leading-[0.9] tracking-[-0.02em]">
             <SplitWords text={first} play={play} delay={AFTER_BANG + 0.15} />
-            <br />
-            <span className="italic text-accent">
-              <SplitWords text={rest.join(" ")} play={play} delay={AFTER_BANG + 0.3} />
-            </span>
+            {rest.length > 0 && (
+              <>
+                <br />
+                <span className="italic text-accent">
+                  <SplitWords text={rest.join(" ")} play={play} delay={AFTER_BANG + 0.3} />
+                </span>
+              </>
+            )}
           </h1>
 
           <motion.p {...fade(0.55)} className="mt-8 max-w-md text-base leading-relaxed text-text/75 sm:text-lg">

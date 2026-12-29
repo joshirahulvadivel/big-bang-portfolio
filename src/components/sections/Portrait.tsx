@@ -16,7 +16,7 @@ export function Portrait() {
         />
       </div>
       <figcaption className="mt-4 flex justify-between gap-4 md:flex-col md:gap-1 lg:flex-row lg:gap-4 text-[10px] uppercase tracking-[0.25em] text-muted">
-        <span>{profile.name}</span>
+        <span className="normal-case">{profile.name}</span>
         <span>{profile.location}</span>
       </figcaption>
     </figure>

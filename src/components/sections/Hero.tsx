@@ -40,9 +40,10 @@ export default function Hero() {
             )}
           </h1>
 
-          <motion.p {...fade(0.55)} className="mt-8 max-w-md text-base leading-relaxed text-text/75 sm:text-lg">
-            {profile.tagline}
-          </motion.p>
+          <motion.div {...fade(0.55)} className="mt-8 max-w-md">
+            <p className="font-medium text-text">{profile.fullName}</p>
+            <p className="mt-2 text-base leading-relaxed text-text/75 sm:text-lg">{profile.tagline}</p>
+          </motion.div>
 
           <motion.div {...fade(0.7)} className="mt-10 flex flex-wrap items-center gap-4">
             <Magnetic>

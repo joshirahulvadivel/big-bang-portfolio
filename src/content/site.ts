@@ -1,26 +1,30 @@
-// All text shown on the site. Edit here; no component changes needed.
+// Portfolio profile and career details from the downloadable résumé.
+
+const company = "araCreate Group";
 
 export const profile = {
   name: "josh",
+  fullName: "Joshirahul Vadivel",
   firstName: "josh",
   role: "Project, Program & Operations Professional",
+  company,
   location: "Erode, India",
   email: "joshirahulvadivel@gmail.com",
   linkedin: "https://in.linkedin.com/in/joshirahulvadivel",
   resume: "/joshirahul-vadivel-resume.pdf",
   portrait: "/joshirahul-vadivel-portrait.webp",
   avatar: "/joshirahul-vadivel-avatar.webp",
-  headline: "Associate Project Manager · araCreate Group",
+  headline: `Associate Project Manager · ${company}`,
   contactNote:
     "Open to project, program and operations roles. Send a message below, or reach me by email or LinkedIn.",
   tagline:
-    "I keep projects, teams and international clients moving: on time, on SLA, and on the same page.",
+    "I coordinate project delivery, client operations and cross-functional teams for international brands and startups.",
   summary:
-    "Project, program and operations professional with 4+ years at araCreate Group, progressing from Moderator through Senior Moderator and Operations Team Lead to Associate Project Manager. I coordinate stakeholders, clients and vendors across risks, escalations, SLA/KPI commitments and reporting for international clients.",
+    `In more than four years at ${company}, I progressed from frontline moderation through quality oversight and operations leadership to Associate Project Manager. I coordinate clients, vendors and delivery teams, track milestones and risks, and report on service commitments. My work includes 24/7 operations, workshops for 200+ students and hands-on software testing support.`,
 };
 
 export const stats = [
-  { value: "4+", label: "Years at araCreate Group" },
+  { value: "4+", label: `Years at ${company}` },
   { value: "6+", label: "International luxury-brand projects" },
   { value: "200+", label: "Students reached through workshops" },
   { value: "24/7", label: "Service delivery coordinated" },
@@ -50,10 +54,14 @@ export const competencies = [
 ];
 
 export const tools = [
-  { group: "Project & Work", items: ["Jira", "Confluence", "Microsoft Project", "Asana", "Trello"] },
-  { group: "Reporting & Analytics", items: ["Excel", "Power BI", "Google Sheets", "PowerPoint"] },
-  { group: "Collaboration", items: ["Teams", "Slack", "Zoom", "Outlook", "SharePoint"] },
-  { group: "AI-Assisted", items: ["Research", "Planning", "Documentation", "Data analysis", "Reporting"] },
+  { group: "Project & Work Management", items: ["Jira", "Confluence", "Microsoft Project", "Asana", "Trello"] },
+  { group: "Reporting & Analytics", items: ["Microsoft Excel", "Power BI", "Google Sheets", "Microsoft PowerPoint"] },
+  { group: "Collaboration & Documentation", items: ["Microsoft Teams", "Slack", "Zoom", "Microsoft Outlook", "SharePoint"] },
+  {
+    group: "AI-Assisted Productivity",
+    items: ["Research", "Planning", "Documentation", "Data analysis", "Reporting", "Workflow improvement"],
+    note: "I review AI-generated output for accuracy.",
+  },
 ];
 
 export type Project = {
@@ -69,15 +77,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Digital Systems Upgrade",
+    name: "Legacy Engineering Platform Upgrade",
     client: "Bernhard Halle Nachfl. GmbH",
     role: "Associate Project Manager",
     summary:
       "Digital modernization of a 152-year-old engineering brand's web presence and platform.",
     points: [
-      "Supported planning and scheduling; coordinated client and delivery-team communication.",
+      "Supported planning and scheduling and coordinated communication between the client and delivery team.",
       "Tracked milestones, risks and dependencies, and prepared stakeholder updates.",
-      "Testing support: validated functionality, reported defects, retested fixes.",
+      "Validated functionality, reported defects and retested fixes.",
     ],
     tags: ["Planning", "Stakeholders", "QA"],
   },
@@ -88,8 +96,8 @@ export const projects: Project[] = [
     summary:
       "Client-facing delivery of brand-protection operations for Gucci, Louis Vuitton and Celine.",
     points: [
-      "Owned quality requirements, reporting, client communication, escalations and SLA commitments.",
-      "Completed successfully and recognised with a Client Appreciation award.",
+      "Managed quality requirements, reporting, client communication, escalations and SLA commitments.",
+      "Earned client appreciation for the successful delivery of the project.",
     ],
     tags: ["Luxury brands", "SLA", "Award"],
   },
@@ -99,7 +107,7 @@ export const projects: Project[] = [
     role: "Event Manager & Coordinator",
     summary: "Workshops and events for 200+ students across schools and colleges.",
     points: [
-      "Coordinated trainers, curriculum, documentation, QA, equipment and industry partners.",
+      "Coordinated trainers and industry partners, and organized curriculum, documentation, equipment and quality checks.",
       "Managed stakeholder communication, logistics and operational readiness.",
     ],
     tags: ["Events", "Logistics", "Partners"],
@@ -108,10 +116,10 @@ export const projects: Project[] = [
     name: "24/7 Social Platform Moderation",
     client: "Jodel",
     role: "Project Manager (Client-Facing)",
-    summary: "Continuous 24/7 moderation delivery on a hyperlocal community social platform.",
+    summary: "Round-the-clock moderation for Jodel, a hyperlocal social platform.",
     points: [
-      "Project administration across shift operations, workflow execution and quality control.",
-      "Owned performance tracking, reporting and escalations for the account.",
+      "Managed shift operations, moderation workflows, quality control and performance tracking.",
+      "Owned reporting and escalations for the account.",
     ],
     tags: ["24/7 Ops", "Quality", "Reporting"],
   },
@@ -134,10 +142,11 @@ export const experience = [
     focus: "Project & Stakeholder Management",
     period: "Oct 2024 – Present",
     points: [
-      "Coordinate project and operational workstreams from planning through execution.",
-      "Track milestones, risks, issues and escalations; resolve dependencies with clients, vendors and partners.",
-      "Report progress through management reports, updates and presentations.",
-      "Manage vendor requirements, quotations and procurement; plan and run academy events.",
+      "Coordinate projects and operations from planning through execution, aligning stakeholders, deliverables and timelines.",
+      "Track milestones, deadlines, risks and escalations, and resolve issues and dependencies with clients, vendors, partners and internal teams.",
+      "Prepare management reports, project updates, presentations and documentation to support decisions.",
+      "Manage vendor requirements, quotations and procurement follow-ups.",
+      "Plan and run academy workshops and events, coordinating logistics, equipment and partners.",
     ],
   },
   {
@@ -146,8 +155,9 @@ export const experience = [
     period: "Feb 2024 – Sep 2024",
     points: [
       "Led service operations across six areas: content moderation, fraud detection, brand protection, data enrichment, lead generation and e-commerce support.",
-      "Coordinated 24/7 delivery through shift planning, workload allocation and quality control.",
-      "Owned delivery, client communication and SLA commitments for international brands and startups.",
+      "Coordinated 24/7 client service through shift planning, workload allocation, quality control and team performance tracking.",
+      "Managed projects for international brands and startups, owning delivery, quality, client communication and SLA commitments.",
+      "Handled escalations and reporting for client-facing projects.",
     ],
   },
   {
@@ -155,8 +165,9 @@ export const experience = [
     focus: "Quality, Process Control & Escalation",
     period: "Dec 2022 – Jan 2024",
     points: [
-      "Oversaw quality and performance across six-plus international luxury-brand projects.",
-      "Handled workflow escalations and quality checks; supported team training.",
+      "Oversaw quality and performance across six-plus international luxury-brand projects, maintaining data accuracy and process compliance.",
+      "Handled workflow escalations and quality checks, working with stakeholders on assigned projects.",
+      "Supported team training and coordination to keep work consistent with client requirements.",
     ],
   },
   {
@@ -164,15 +175,15 @@ export const experience = [
     focus: "Frontline Operations",
     period: "Sep 2021 – Mar 2022",
     points: [
-      "Executed data labelling, content review, product enrichment and fraud-detection workflows.",
-      "Identified and escalated exceptions for additional review.",
+      "Followed defined processes for data labelling, content review, product enrichment and fraud detection.",
+      "Identified exceptions that needed additional review and escalated them for resolution.",
     ],
   },
 ];
 
 export const education = {
   degree: "B.Sc. Information Technology",
-  school: "Bharathidasan College of Arts and Science, Erode",
+  school: "Bharathidasan College of Arts and Science, Erode, India",
   period: "2018 – 2021",
 };
 
@@ -183,8 +194,8 @@ export const certifications = [
 ];
 
 export const award = {
-  name: "Client Appreciation – Navee Brand Protection",
-  detail: "Recognised by the client for outstanding work and successful completion of the project.",
+  name: "Client Appreciation – Navee Brand Protection Project",
+  detail: "Navee recognised the quality of the work and the successful delivery of its brand protection project.",
 };
 
 export const languages = ["Tamil – full professional fluency", "English – professional working proficiency"];

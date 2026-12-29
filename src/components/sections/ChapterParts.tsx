@@ -1,5 +1,5 @@
 import { CHAPTERS, formatAge } from "@/lib/story";
-import type { experience } from "@/content/site";
+import { profile, type experience } from "@/content/site";
 import { Reveal, SplitWords } from "../fx";
 
 /** Chapter heading: number, era and cosmic time, then a two-tone serif title. */
@@ -52,7 +52,7 @@ export function RoleBlock({ role, current }: { role: Role; current?: boolean }) 
         </div>
         <div>
           <h3 className="font-serif text-3xl sm:text-4xl">{role.role}</h3>
-          <p className="mt-1 text-sm text-muted">{role.focus}</p>
+          <p className="mt-1 text-sm text-muted">{profile.company} · {role.focus}</p>
           <ul className="mt-6 space-y-3">
             {role.points.map((p) => (
               <li key={p} className="flex gap-4 text-[15px] leading-relaxed text-text/75">

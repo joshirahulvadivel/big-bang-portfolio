@@ -7,7 +7,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const serif = Instrument_Serif({ variable: "--font-serif", weight: "400", style: ["normal", "italic"], subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: `${profile.name} · ${profile.role}`,
+  title: `${profile.fullName} · ${profile.role}`,
   description: profile.summary,
 };
 

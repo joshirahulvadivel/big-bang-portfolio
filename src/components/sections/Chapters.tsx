@@ -92,7 +92,7 @@ export function CosmicWeb() {
             <RoleBlock role={seniorMod} />
           </div>
         </div>
-        <div className="mt-16 grid gap-8 md:grid-cols-4">
+        <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {tools.map((t, i) => (
             <Reveal key={t.group} delay={i * 0.06}>
               <p className="mb-4 text-xs uppercase tracking-[0.22em] text-muted">{t.group}</p>
@@ -101,6 +101,7 @@ export function CosmicWeb() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              {t.note && <p className="mt-3 text-sm text-muted">{t.note}</p>}
             </Reveal>
           ))}
         </div>

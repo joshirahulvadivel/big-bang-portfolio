@@ -1,8 +1,8 @@
 // All text shown on the site. Edit here; no component changes needed.
 
 export const profile = {
-  name: "Joshirahul Vadivel",
-  firstName: "Joshirahul",
+  name: "josh",
+  firstName: "josh",
   role: "Project, Program & Operations Professional",
   location: "Erode, India",
   email: "joshirahulvadivel@gmail.com",

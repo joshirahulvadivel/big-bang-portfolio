@@ -57,7 +57,7 @@ export default function Loader() {
           transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
         >
           <div className="flex justify-between text-xs uppercase tracking-[0.25em] text-muted">
-            <span>{profile.name}</span>
+            <span className="normal-case">{profile.name}</span>
             <span>13.8 billion years ago</span>
           </div>
           <div>

@@ -12,7 +12,7 @@ export const profile = {
   resume: "/joshirahul-vadivel-resume.pdf",
   portrait: "/joshirahul-vadivel-portrait.webp",
   avatar: "/joshirahul-vadivel-avatar.webp",
-  headline: "Project & Operations Manager · araCreate Group",
+  headline: "Project & Operations Professional · Open to new roles",
   contactNote:
     "Open to project and operations roles, including international relocation and remote roles. Send a message below, or reach me by email or LinkedIn.",
   tagline:
@@ -143,6 +143,7 @@ export const projects: Project[] = [
 export const experience = [
   {
     role: "Project & Operations Manager",
+    company: "araCreate Group",
     focus: "Projects, Operations & Stakeholders",
     period: "Oct 2024 – Dec 2026",
     points: [
@@ -157,6 +158,7 @@ export const experience = [
   },
   {
     role: "Operations Team Lead",
+    company: "araCreate Group",
     focus: "Team & Operations Leadership",
     period: "Feb 2024 – Sep 2024",
     points: [
@@ -169,6 +171,7 @@ export const experience = [
   },
   {
     role: "Senior Operations & Quality Analyst",
+    company: "araCreate Group",
     focus: "Quality & Operational Workflows",
     period: "Dec 2022 – Jan 2024",
     points: [
@@ -179,6 +182,7 @@ export const experience = [
   },
   {
     role: "Operations Executive",
+    company: "araCreate Group",
     focus: "Frontline Operations",
     period: "Sep 2021 – Mar 2022",
     points: [

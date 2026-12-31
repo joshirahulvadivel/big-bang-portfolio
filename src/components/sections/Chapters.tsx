@@ -109,7 +109,7 @@ export function CosmicWeb() {
   );
 }
 
-/** Chapter 5 · Earth: the present role and what it takes. */
+/** Chapter 5 · Earth: the latest role and what it takes. */
 export function EarthChapter() {
   return (
     <section id="earth" data-stage="5" className={shell}>
@@ -119,10 +119,10 @@ export function EarthChapter() {
             index={5}
             title="A world takes shape:"
             italic="leading projects."
-            sub="Molten rock cooled into oceans and continents. Everything before led here: coordinating projects end to end."
+            sub="Molten rock cooled into oceans and continents. Everything before led here: coordinating projects end to end, ready for what comes next."
           />
           <div className="mt-14">
-            <RoleBlock role={apm} current />
+            <RoleBlock role={apm} />
           </div>
         </div>
         <div className="mt-12">

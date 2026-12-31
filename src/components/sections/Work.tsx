@@ -175,14 +175,28 @@ export default function Work() {
         <div className="mt-12 space-y-4">
           {projects.map((p, i) => (
             <Reveal key={p.name} delay={i * 0.04}>
-              <button onClick={() => openProject(i)} className="glass w-full rounded-2xl p-6 text-left">
-                <div className="flex justify-between text-xs">
-                  <span className="text-accent">0{i + 1}</span>
-                  <span className="text-muted">Open →</span>
+              <button
+                onClick={() => openProject(i)}
+                className="glass w-full rounded-2xl !border-accent/40 bg-[#2a3040]/25 p-6 text-left shadow-[0_0_24px_-6px_rgb(242_194_122/0.35),inset_0_0_0_1px_rgb(242_194_122/0.08)] transition-colors active:!border-accent/75"
+              >
+                <div className="flex items-center gap-3 text-xs">
+                  <span className="text-accent tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="h-px w-10 bg-accent shadow-[0_0_6px] shadow-accent" />
                 </div>
-                <p className="mt-6 text-[10px] uppercase tracking-[0.22em] text-muted">{p.client}</p>
+                <p className="mt-5 text-[10px] uppercase tracking-[0.22em] text-muted">{p.client}</p>
                 <h3 className="mt-2 font-serif text-3xl leading-tight">{p.name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{p.summary}</p>
+                <p className="mt-3 text-sm leading-relaxed text-text/70">{p.summary}</p>
+                <ul className="mt-5 flex flex-wrap gap-2">
+                  {p.tags.map((t) => (
+                    <li key={t} className="rounded-full border border-accent/45 px-3 py-1 text-[11px] text-accent">
+                      {t}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-5 flex items-end justify-between gap-4 text-xs">
+                  <span className="text-text/85">{p.role}</span>
+                  <span className="shrink-0 text-accent">Open case →</span>
+                </div>
               </button>
             </Reveal>
           ))}

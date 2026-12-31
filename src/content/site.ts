@@ -14,7 +14,7 @@ export const profile = {
   avatar: "/joshirahul-vadivel-avatar.webp",
   headline: "Project & Operations Professional · Open to new roles",
   contactNote:
-    "Open to project and operations roles, including international relocation and remote roles. Send a message below, or reach me by email or LinkedIn.",
+    "Open to project and operations roles, including international relocation and remote roles. Reach me by email, phone or LinkedIn.",
   tagline:
     "I keep projects, teams and international clients moving: on time, on SLA, and on the same page.",
   summary:

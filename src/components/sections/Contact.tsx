@@ -1,6 +1,5 @@
 import { award, profile } from "@/content/site";
 import { Magnetic, Reveal, SectionFade, SplitWords } from "../fx";
-import ContactForm from "../ContactForm";
 import { ChapterHead } from "./ChapterParts";
 import { Avatar } from "./Portrait";
 import credits from "@/data/space-credits.json";
@@ -65,9 +64,6 @@ export default function Contact() {
               Resume ↓
             </a>
           </Magnetic>
-        </Reveal>
-        <Reveal delay={0.35} className="mt-16 w-full max-w-3xl">
-          <ContactForm />
         </Reveal>
       </SectionFade>
 

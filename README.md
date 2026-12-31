@@ -14,7 +14,7 @@ scene behind the page moves through cosmic time as you scroll.
 - Selected work in a rotating 3D gallery on desktop and as stacked cards on phones,
   each opening a case study.
 - A globe of the cities the work connects to.
-- A contact form that sends email through Resend, plus a downloadable résumé.
+- Email, phone and LinkedIn links, plus a downloadable résumé.
 - Optional ambient soundtrack that follows the story.
 - Layouts for phones, tablets and desktops, and less motion when the visitor's
   system asks for reduced motion.
@@ -28,14 +28,13 @@ scene behind the page moves through cosmic time as you scroll.
 | Motion | Framer Motion, Lenis smooth scroll |
 | Styling | Tailwind CSS 4 |
 | State | Zustand |
-| Email | Resend |
 | Imagery | NASA imagery, resized with sharp |
 
 ## Layout
 
 ```
 src/
-├── app/                 # Page, layout, global styles, /api/contact route
+├── app/                 # Page, layout, global styles
 ├── components/
 │   ├── sections/        # One component per chapter, plus the portrait
 │   ├── three/           # 3D scene: backdrop, story, Earth, warp, work gallery
@@ -63,17 +62,6 @@ are needed. The chapters and their cosmic ages are defined in `src/lib/story.ts`
 | `pnpm preview` | Build for Cloudflare Workers and run it locally in the Workers runtime |
 | `pnpm deploy` | Build for Cloudflare Workers and deploy |
 
-### Contact form
-
-Copy `.env.example` to `.env.local` and fill in:
-
-- `RESEND_API_KEY`: an API key from https://resend.com/api-keys
-- `CONTACT_TO_EMAIL`: where messages are delivered
-- `CONTACT_FROM_EMAIL`: optional; the sender, on a domain verified in Resend
-
-Without these, the site still runs, and the form tells visitors to send an email
-instead.
-
 ## Deploy
 
 The site runs on Cloudflare Workers through the
@@ -82,9 +70,6 @@ The site runs on Cloudflare Workers through the
 
 - Build command: `npx opennextjs-cloudflare build`
 - Deploy command: `npx opennextjs-cloudflare deploy`
-
-In production, the contact form's keys are set as Worker secrets (Settings →
-Variables and Secrets), not in `.env.local`.
 
 ## Credits
 

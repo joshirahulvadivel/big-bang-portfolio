@@ -6,7 +6,7 @@ import { ageAt, formatAge, yearAt } from "@/lib/story";
 import { scrollState, useUi } from "@/lib/store";
 
 /** Page elements the clock gives way to when they pass beneath it. */
-const TEXT = "p, h1, h2, h3, li, dt, dd, a, button, label, input, textarea, .glass";
+const TEXT = "p, h1, h2, h3, li, dt, dd, a, button, label, input, textarea, footer, details, .glass";
 
 /** Bottom-left clock: time since the Big Bang for the current scroll position, and the career year beside it. */
 export default function CosmicClock() {

@@ -14,7 +14,7 @@ scene behind the page moves through cosmic time as you scroll.
 - Selected work in a rotating 3D gallery on desktop and as stacked cards on phones,
   each opening a case study.
 - A globe of the cities the work connects to.
-- Email, phone and LinkedIn links, plus a downloadable résumé.
+- Email, phone, WhatsApp and LinkedIn links, plus a downloadable résumé.
 - Optional ambient soundtrack that follows the story.
 - Layouts for phones, tablets and desktops, and less motion when the visitor's
   system asks for reduced motion.

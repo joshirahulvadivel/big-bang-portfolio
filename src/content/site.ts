@@ -9,13 +9,14 @@ export const profile = {
   email: "joshirahulvadivel@gmail.com",
   phone: "+91 63829 54476",
   phoneHref: "tel:+916382954476",
+  whatsapp: "https://wa.me/916382954476",
   linkedin: "https://www.linkedin.com/in/joshirahulvadivel/",
   resume: "/joshirahul-vadivel-resume.pdf",
   portrait: "/joshirahul-vadivel-portrait.webp",
   avatar: "/joshirahul-vadivel-avatar.webp",
   headline: "Project & Operations Professional · Open to new roles",
   contactNote:
-    "Open to project and operations roles, including international relocation and remote roles. Reach me by email, phone or LinkedIn.",
+    "Open to project and operations roles, including international relocation and remote roles. Reach me by email, phone, WhatsApp or LinkedIn.",
   tagline:
     "I keep projects, teams and international clients moving: on time, on SLA, and on the same page.",
   summary:

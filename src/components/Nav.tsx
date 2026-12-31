@@ -45,8 +45,8 @@ export default function Nav() {
         className="fixed inset-x-0 top-0 z-50 mix-blend-difference"
       >
         <nav className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 sm:px-10">
-          <a href="#top" className="flex items-center gap-3 text-sm">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 font-serif text-base italic">JV</span>
+          <a href="#top" aria-label={profile.name} className="flex items-center gap-3 text-sm">
+            <span aria-hidden className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 font-serif text-base italic">JV</span>
             <span className="hidden sm:inline">{profile.name}</span>
           </a>
 

@@ -2,6 +2,7 @@
 
 export const profile = {
   name: "Joshirahul Vadivel",
+  fullName: "Joshirahul Vadivel",
   firstName: "Joshirahul",
   role: "Project & Operations Professional",
   location: "Erode, Tamil Nadu, India",
@@ -57,9 +58,8 @@ export const tools = [
   { group: "Collaboration", items: ["Microsoft Teams", "SharePoint", "Slack"] },
   {
     group: "AI-Assisted Productivity",
-    items: [
-      "Working proficiency with AI tools for research, planning, documentation, data analysis, reporting and workflow improvement; output reviewed for accuracy.",
-    ],
+    items: ["Research", "Planning", "Documentation", "Data analysis", "Reporting", "Workflow improvement"],
+    note: "I review AI-generated output for accuracy.",
   },
 ];
 

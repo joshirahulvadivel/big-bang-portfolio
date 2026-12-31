@@ -69,7 +69,7 @@ export default function Contact() {
 
       <footer className="mx-auto mt-24 flex w-full max-w-[1400px] flex-col gap-3 border-t border-line py-8 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
         <span>
-          © {new Date().getFullYear()} {profile.name}
+          © {new Date().getFullYear()} {profile.fullName}
         </span>
         <span>{profile.location}</span>
         <a href="#top" className="hover:text-text">Back to top ↑</a>

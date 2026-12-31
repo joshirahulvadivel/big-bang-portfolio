@@ -3,8 +3,8 @@
 export const profile = {
   name: "Joshirahul Vadivel",
   firstName: "Joshirahul",
-  role: "Project, Program & Operations Professional",
-  location: "Erode, India",
+  role: "Project & Operations Professional",
+  location: "Erode, Tamil Nadu, India",
   email: "joshirahulvadivel@gmail.com",
   phone: "+91 63829 54476",
   phoneHref: "tel:+916382954476",
@@ -12,49 +12,49 @@ export const profile = {
   resume: "/joshirahul-vadivel-resume.pdf",
   portrait: "/joshirahul-vadivel-portrait.webp",
   avatar: "/joshirahul-vadivel-avatar.webp",
-  headline: "Associate Project Manager · araCreate Group",
+  headline: "Project & Operations Manager · araCreate Group",
   contactNote:
-    "Open to project, program and operations roles. Send a message below, or reach me by email or LinkedIn.",
+    "Open to project and operations roles, including international relocation and remote roles. Send a message below, or reach me by email or LinkedIn.",
   tagline:
     "I keep projects, teams and international clients moving: on time, on SLA, and on the same page.",
   summary:
-    "Project, program and operations professional with 4+ years at araCreate Group, progressing from Moderator through Senior Moderator and Operations Team Lead to Associate Project Manager. I coordinate stakeholders, clients and vendors across risks, escalations, SLA/KPI commitments and reporting for international clients. Experience includes 24/7 service delivery, events and workshops for 200+ students, and QA exposure.",
+    "Project and operations professional with 4+ years of experience in 24/7 service delivery, project coordination and international client operations, having progressed from Operations Executive to Project & Operations Manager. Led teams of 10–20 people and moderation operations that maintained 99.998% accuracy across 2.1 million images and videos. Contributed to expanding a German client’s engagement from 1 to 7 service areas, and managed brand-protection delivery covering Gucci, Louis Vuitton and Celine product listings. Led events and workshops for 200+ students, and coordinated operations for a NASA Space Apps Challenge local event with 550+ students.",
 };
 
 export const stats = [
-  { value: "4+", label: "Years at araCreate Group" },
-  { value: "6+", label: "International luxury-brand projects" },
-  { value: "200+", label: "Students reached through workshops" },
-  { value: "24/7", label: "Service delivery coordinated" },
+  { value: "4+", label: "Years in 24/7 service delivery and project coordination" },
+  { value: "2.1M", label: "Images and videos moderated at 99.998% accuracy" },
+  { value: "1 → 7", label: "Service areas for a German client" },
+  { value: "550+", label: "Students at NASA Space Apps Erode" },
 ];
 
 export const competencies = [
   {
-    title: "Project & Program Management",
-    items: ["Project Coordination", "Program Coordination", "Project Planning", "Timeline & Milestone Tracking", "Risk & Issue Management", "Change Request Tracking", "Delivery Coordination"],
+    title: "Project & Operations Management",
+    items: ["Project Planning", "Project Coordination", "Scheduling", "Milestone Tracking", "Risk and Issue Management", "Resource Allocation", "Budget and Expense Tracking", "Agile and SDLC"],
   },
   {
-    title: "Operations & Service Delivery",
-    items: ["Operations Management", "24/7 Operations", "SLA / KPI Management", "Workflow Management", "Escalation Management", "Process Improvement", "Quality Control"],
+    title: "Team & Stakeholder Management",
+    items: ["Team Leadership", "Shift Scheduling", "Training and Onboarding", "International Client Coordination", "Stakeholder Management", "Vendor Management", "Procurement"],
   },
   {
-    title: "Client & Stakeholder Management",
-    items: ["Client Management", "Stakeholder Communication", "Vendor Management", "Procurement & Quotations", "Partner Coordination", "Cross-functional Coordination"],
+    title: "Service Delivery & Quality Management",
+    items: ["24/7 Operations", "SLA and KPI Monitoring", "Escalation Management", "Process Improvement", "Quality Assurance", "Software Testing", "Defect Tracking"],
   },
   {
-    title: "Events & Programs",
-    items: ["Event Management", "Workshop Coordination", "Academy Operations", "Training Coordination", "Logistics Coordination", "Operational Readiness"],
+    title: "Event & Workshop Operations",
+    items: ["Event Planning", "Workshop Coordination", "Logistics", "Volunteer Management"],
   },
   {
-    title: "Quality & Testing",
-    items: ["QA Coordination", "Defect Tracking", "Validation & Retesting", "Requirements / PRD Tracking"],
+    title: "Reporting & Analytics",
+    items: ["Performance Reporting", "Microsoft Excel", "Google Sheets", "Power BI"],
   },
 ];
 
 export const tools = [
-  { group: "Project & Work Management", items: ["Jira", "Confluence", "Microsoft Project", "Asana", "Trello"] },
-  { group: "Reporting & Analytics", items: ["Microsoft Excel", "Power BI", "Google Sheets", "Microsoft PowerPoint"] },
-  { group: "Collaboration & Documentation", items: ["Microsoft Teams", "Slack", "Zoom", "Microsoft Outlook", "SharePoint"] },
+  { group: "Project Management", items: ["Jira", "Confluence", "Microsoft Project", "Asana", "Trello", "Notion"] },
+  { group: "Reporting & Analytics", items: ["Microsoft Excel", "Google Sheets", "Power BI", "Microsoft PowerPoint"] },
+  { group: "Collaboration", items: ["Microsoft Teams", "SharePoint", "Slack"] },
   {
     group: "AI-Assisted Productivity",
     items: [
@@ -76,75 +76,83 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Digital Systems Upgrade for a Legacy Engineering Platform",
-    client: "Bernhard Halle Nachfl. GmbH",
-    role: "Associate Project Manager",
-    summary: "Digital modernization of a 152-year-old engineering brand's web presence and platform.",
+    name: "24/7 Social Platform Moderation Operations",
+    client: "Jodel",
+    role: "Project & Operations Manager · 2024 – 2026",
+    summary: "Delivered uninterrupted, consistent moderation coverage across three daily shifts.",
     points: [
-      "Supported planning and scheduling, coordinated client and delivery-team communication, tracked milestones, risks and dependencies, and prepared stakeholder updates.",
-      "Provided testing support alongside project duties: validated functionality, reported defects, retested fixes.",
+      "Maintained 99.998% project-level accuracy across 2.1 million images and videos during the engagement.",
+      "Managed client escalations, acknowledged within 5–10 minutes and resolved within the same shift.",
+      "Acted as primary client contact for root-cause resolution and daily, weekly and monthly performance reporting.",
     ],
-    tags: ["Planning", "Stakeholders", "QA"],
+    tags: ["24/7 Ops", "99.998% accuracy", "Reporting"],
+  },
+  {
+    name: "E-commerce and Marketplace Operations",
+    client: "Brandback",
+    role: "Client-facing operations",
+    summary: "Contributed to expanding the client’s engagement from 1 to 7 operational service areas.",
+    points: [
+      "Worked directly with the German client team on operational requirements, service delivery and project reporting throughout the 30+ month engagement.",
+    ],
+    tags: ["E-commerce", "1 → 7 services", "30+ months"],
   },
   {
     name: "Brand Protection Operations",
     client: "Navee",
-    role: "Project Manager (Client-Facing)",
+    role: "Client-facing delivery",
     summary:
-      "Managed client-facing delivery of brand-protection operations for international luxury brands Gucci, Louis Vuitton and Celine.",
+      "Managed client-facing delivery for brand protection covering Gucci, Louis Vuitton and Celine product listings on global marketplaces such as eBay, OLX and Alibaba.",
     points: [
-      "Covered quality requirements, reporting, client communication, escalations and SLA commitments.",
-      "Completed successfully with client appreciation.",
+      "Coordinated quality standards, SLA commitments, reporting and escalations.",
+      "Supported image labelling and product categorisation for the client’s machine-learning platform.",
+      "Received client appreciation for successful delivery of luxury-brand protection work.",
     ],
     tags: ["Luxury brands", "SLA", "Award"],
   },
   {
-    name: "Events & Workshop Management",
-    client: "ACA Academy",
-    role: "Event Manager & Coordinator",
-    summary: "Delivered workshops and events for 200+ students across schools and colleges.",
-    points: [
-      "Coordinated trainers, curriculum, documentation, QA, equipment and industry partners.",
-      "Managed stakeholder communication, logistics and operational readiness.",
-    ],
-    tags: ["Events", "Logistics", "Partners"],
-  },
-  {
-    name: "24/7 Social Platform Moderation Operations",
-    client: "Jodel",
-    role: "Project Manager (Client-Facing)",
+    name: "Events and Workshop Management",
+    client: "araCreate Academy",
+    role: "Event & workshop lead",
     summary:
-      "Managed project administration and operational coordination for continuous 24/7 moderation delivery on Jodel, a hyperlocal community social platform.",
+      "Led event execution and weekend workshops for 200+ students across multiple schools and colleges, including a 10-day bootcamp at VCET college.",
     points: [
-      "Covered shift operations, workflow execution, quality control and performance tracking.",
-      "Owned reporting and escalations for the account.",
+      "Managed event planning and readiness, coordinating trainers, curriculum, industry partners, component suppliers, equipment, documentation, logistics and quality checks.",
     ],
-    tags: ["24/7 Ops", "Quality", "Reporting"],
+    tags: ["Events", "200+ students", "Bootcamp"],
   },
   {
-    name: "E-commerce Operations / Client-Facing Project Operations",
-    client: "Brandback",
-    role: "Project Manager (Client-Facing)",
-    summary: "Managed the project end to end for Brandback, a German e-commerce startup.",
-    points: [
-      "Oversaw admin-panel operations.",
-      "Coordinated business operations and service delivery.",
-    ],
-    tags: ["E-commerce", "Startup", "Delivery"],
+    name: "International Space Apps Challenge – Erode Local Event",
+    client: "NASA",
+    role: "Event operations · November 2026",
+    summary:
+      "Coordinated event operations for the Erode, India, local event of this annual global hackathon for 550+ students, covering registration, venue, logistics and scheduling.",
+    points: ["Managed the volunteers supporting event delivery."],
+    tags: ["Hackathon", "550+ students", "Volunteers"],
+  },
+  {
+    name: "Digital Systems Upgrade",
+    client: "Bernhard Halle Nachfl. GmbH",
+    role: "Project coordination & testing",
+    summary: "Supported project planning, scheduling, stakeholder communication and milestone tracking.",
+    points: ["Validated functionality, reported defects and retested fixes."],
+    tags: ["Planning", "Stakeholders", "QA"],
   },
 ];
 
 export const experience = [
   {
-    role: "Associate Project Manager",
-    focus: "Project & Stakeholder Management",
-    period: "Oct 2024 – Present",
+    role: "Project & Operations Manager",
+    focus: "Projects, Operations & Stakeholders",
+    period: "Oct 2024 – Dec 2026",
     points: [
-      "Coordinate project and operational workstreams from planning through execution, aligning stakeholders, deliverables, timelines and dependencies.",
-      "Track milestones, deadlines, risks, issues and escalations, and resolve dependencies with clients, vendors, partners and cross-functional teams to keep delivery on schedule.",
-      "Report progress through management reports, project updates, presentations and documentation that support decision-making.",
-      "Manage vendor requirements, quotations and procurement follow-ups.",
-      "Plan and run academy events and workshops, managing logistics, equipment and partner coordination.",
+      "Planned and coordinated projects across multiple workstreams, managing timelines, milestones, deliverables and dependencies through to closure.",
+      "Led 24/7 moderation operations for Jodel, a social platform, owning service delivery and client communication.",
+      "Coordinated stakeholders across international clients, internal teams, vendors, suppliers and business partners.",
+      "Oversaw resource allocation, risks, issues and change requests, together with budget planning, expense tracking, vendor quotations and procurement.",
+      "Led araCreate Academy events and workshops, and coordinated operations for a NASA Space Apps local event.",
+      "Designed and delivered QA intern training, including a 90-minute course on SDLC, Agile and user stories.",
+      "Maintained project documentation, performance reports, quality checks and delivery updates.",
     ],
   },
   {
@@ -152,28 +160,30 @@ export const experience = [
     focus: "Team & Operations Leadership",
     period: "Feb 2024 – Sep 2024",
     points: [
-      "Led day-to-day service operations across six service areas: content moderation, fraud detection, brand protection, data enrichment, lead generation and e-commerce support.",
-      "Coordinated 24/7 client-facing service delivery through shift planning, workload allocation, quality control and team performance tracking.",
-      "Managed client-facing projects for international brands and startups, owning delivery, quality, client communication and SLA commitments; handled escalations and reporting.",
+      "Led a team of 10–20 people across six service areas: content moderation, fraud detection, brand protection, data enrichment, lead generation and e-commerce support.",
+      "Allocated workloads and scheduled shifts to maintain 24/7 service delivery.",
+      "Monitored team performance, productivity, KPIs and quality standards, and prepared performance reports and delivery updates for senior management.",
+      "Managed client communication, escalations and cross-functional coordination.",
+      "Supported team training, onboarding and process improvements.",
     ],
   },
   {
-    role: "Senior Moderator",
-    focus: "Quality, Process Control & Escalation",
+    role: "Senior Operations & Quality Analyst",
+    focus: "Quality & Operational Workflows",
     period: "Dec 2022 – Jan 2024",
     points: [
-      "Oversaw quality and operational performance across six-plus international luxury-brand projects, maintaining data accuracy and process compliance.",
-      "Handled workflow escalations and quality checks, coordinating with stakeholders on assigned projects.",
-      "Supported team training and coordination to keep execution consistent with client requirements.",
+      "Managed quality and operational workflows for international projects in content moderation, fraud detection and product data enrichment.",
+      "Monitored accuracy, productivity and guideline compliance; prepared daily performance and quality reports.",
+      "Handled escalations and errors, and supported team training, knowledge sharing and process improvements.",
     ],
   },
   {
-    role: "Moderator",
+    role: "Operations Executive",
     focus: "Frontline Operations",
     period: "Sep 2021 – Mar 2022",
     points: [
-      "Executed data labelling, content review, product enrichment and fraud-detection workflows with high quality and accuracy, following defined processes.",
-      "Identified exceptions requiring additional review and escalated them for resolution.",
+      "Executed content moderation, image and text classification, data labelling and product data enrichment for international client projects.",
+      "Conducted data validation, product research and fraud identification against client guidelines, meeting accuracy and productivity targets through SOP-driven workflows.",
     ],
   },
 ];
@@ -184,15 +194,9 @@ export const education = {
   period: "2018 – 2021",
 };
 
-export const certifications = [
-  { name: "Risk and Project Management", issuer: "Simplilearn SkillUp" },
-  { name: "Introduction to Six Sigma – Green Belt", issuer: "Simplilearn SkillUp" },
-  { name: "Understanding Operations Management", issuer: "The Open University – OpenLearn" },
-];
-
 export const award = {
   name: "Client Appreciation – Navee Brand Protection Project",
-  detail: "Recognized by the client for outstanding work and successful completion of the project.",
+  detail: "Received client appreciation for successful delivery of luxury-brand protection work.",
 };
 
 export const languages = ["Tamil – full professional fluency", "English – professional working proficiency"];

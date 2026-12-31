@@ -1,4 +1,4 @@
-import { award, certifications, profile } from "@/content/site";
+import { award, profile } from "@/content/site";
 import { Magnetic, Reveal, SectionFade, SplitWords } from "../fx";
 import ContactForm from "../ContactForm";
 import { ChapterHead } from "./ChapterParts";
@@ -14,11 +14,11 @@ export default function Contact() {
             index={6}
             title="Now:"
             italic="13.8 billion years later."
-            sub="Earth's night side, lit by the cities where the work happens. The story so far, recognised and certified."
+            sub="Earth's night side, lit by the cities where the work happens. The story so far, and the recognition along the way."
           />
         </div>
-        <div className="mt-14 grid gap-4 sm:grid-cols-2 md:max-w-[52%] md:grid-cols-1 lg:grid-cols-3">
-          <Reveal className="sm:col-span-2 md:col-span-1 lg:col-span-3">
+        <div className="mt-14 md:max-w-[52%]">
+          <Reveal>
             <div className="glass relative overflow-hidden rounded-3xl p-7">
               <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-accent/15 blur-3xl" />
               <p className="text-xs uppercase tracking-[0.28em] text-accent">Award</p>
@@ -26,15 +26,6 @@ export default function Contact() {
               <p className="mt-3 max-w-lg text-sm text-muted">{award.detail}</p>
             </div>
           </Reveal>
-          {certifications.map((c, i) => (
-            <Reveal key={c.name} delay={0.05 + i * 0.05}>
-              <div className="glass h-full rounded-3xl p-6">
-                <p className="text-[10px] uppercase tracking-[0.25em] text-muted">Certification · 0{i + 1}</p>
-                <h3 className="mt-4 font-serif text-xl leading-tight">{c.name}</h3>
-                <p className="mt-2 text-xs text-muted">{c.issuer}</p>
-              </div>
-            </Reveal>
-          ))}
         </div>
       </SectionFade>
       <div id="contact" className="h-24" />

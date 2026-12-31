@@ -3,7 +3,7 @@ import { Reveal, SectionFade } from "../fx";
 import { ChapterHead, RoleBlock } from "./ChapterParts";
 import { Portrait } from "./Portrait";
 
-// experience is newest first: [Associate PM, Team Lead, Senior Moderator, Moderator]
+// experience is newest first: [Project & Operations Manager, Team Lead, Senior Analyst, Operations Executive]
 const [apm, teamLead, seniorMod, moderator] = experience;
 
 const shell = "relative px-5 py-32 sm:px-10 md:py-40";

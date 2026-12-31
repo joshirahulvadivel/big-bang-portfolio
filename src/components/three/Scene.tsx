@@ -5,21 +5,12 @@ import { Canvas } from "@react-three/fiber";
 import { Environment, Lightformer, PerformanceMonitor } from "@react-three/drei";
 import { Bloom, EffectComposer, Noise, Vignette } from "@react-three/postprocessing";
 import { BlendFunction } from "postprocessing";
-import { flashEl, labelEls } from "@/lib/labels";
-import { globe } from "@/content/site";
+import { flashEl } from "@/lib/labels";
 import Story from "./Story";
 import Warp from "./Warp";
 import Backdrop from "./Backdrop";
 import { SUN } from "./Earth";
 import WorkGallery from "./WorkGallery";
-
-// Label placement around each marker (home, then globe.links in order), so the Europe tags don't overlap.
-const LABEL_OFFSETS = [
-  { dx: 14, dy: 0, side: "right" },
-  { dx: 16, dy: -26, side: "right" },
-  { dx: -16, dy: -10, side: "left" },
-  { dx: 16, dy: 22, side: "right" },
-];
 
 export default function Scene({ eventSource }: { eventSource: React.RefObject<HTMLElement | null> }) {
   const [dpr, setDpr] = useState(1.5);
@@ -68,22 +59,6 @@ export default function Scene({ eventSource }: { eventSource: React.RefObject<HT
           <Vignette offset={0.28} darkness={0.75} />
         </EffectComposer>
       </Canvas>
-      {[{ name: globe.home.name, note: "Home base" }, ...globe.links].map((l, i) => (
-        <div
-          key={l.name}
-          ref={(el) => {
-            labelEls[i] = el;
-          }}
-          data-dx={LABEL_OFFSETS[i]?.dx}
-          data-dy={LABEL_OFFSETS[i]?.dy}
-          data-side={LABEL_OFFSETS[i]?.side}
-          className="globe-tag absolute left-0 top-0"
-          style={{ opacity: 0 }}
-        >
-          <span className="globe-tag-name">{l.name}</span>
-          <span className="globe-tag-note">{l.note}</span>
-        </div>
-      ))}
       <div
         ref={(el) => {
           flashEl.current = el;

@@ -205,12 +205,12 @@ export const award = {
 
 export const languages = ["Tamil – full professional fluency", "English – professional working proficiency"];
 
-// Globe: home base and the places client work connected to.
+// Globe: markers for home base and the places client work connected to.
 export const globe = {
   home: { name: "Erode, India", lat: 11.34, lng: 77.72 },
   links: [
-    { name: "Germany", note: "Bernhard Halle · Jodel · Brandback", lat: 52.52, lng: 13.4 },
-    { name: "France", note: "Louis Vuitton · Celine", lat: 48.86, lng: 2.35 },
-    { name: "Italy", note: "Gucci", lat: 43.77, lng: 11.25 },
+    { name: "Germany", lat: 52.52, lng: 13.4 },
+    { name: "France", lat: 48.86, lng: 2.35 },
+    { name: "Italy", lat: 43.77, lng: 11.25 },
   ],
 };
